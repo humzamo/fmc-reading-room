@@ -1,5 +1,47 @@
 [
   {
+    "proceeding_number": "26-17",
+    "proceeding_title": "In re MSC Mediterranean Shipping Company S.A. and Zim Integrated Shipping Services Ltd. – Possible Operation Under an Unfiled Agreement and Monitoring Violations",
+    "document_number": 1,
+    "description": "Served Order to Show Cause",
+    "served_date": "2026-12-02",
+    "file_name": "01_Served Order to Show Cause.pdf",
+    "file_path": "26-17_In re MSC Mediterranean Shipping Company S.A. and Zim Integrated Shipping Services Ltd. – Possible Operation Under an Unfiled Agreement and Monitori/01_Served Order to Show Cause.pdf"
+  },
+  {
+    "proceeding_number": "26-04",
+    "proceeding_title": "Orleans International, Inc. v. Hapag Lloyd AG",
+    "document_number": 42,
+    "description": "Received Notice of Appearance (Hilker)",
+    "served_date": "2026-12-01",
+    "file_name": "42_Received Notice of Appearance (Hilker).pdf",
+    "file_path": "26-04_Orleans International, Inc. v. Hapag Lloyd AG/42_Received Notice of Appearance (Hilker).pdf"
+  },
+  {
+    "proceeding_number": "26-13",
+    "proceeding_title": "In re COSCO Shipping Lines Co., Ltd. – Compliance with Order to Pay Reparations in FMC Docket No. 2022(I)",
+    "document_number": 2,
+    "description": "Received Respondent COSCO Shipping Lines Co., Ltd.’s Motion for Confidential Treatment (confidential version)",
+    "served_date": "2026-12-01",
+    "unavailable": true
+  },
+  {
+    "proceeding_number": "26-13",
+    "proceeding_title": "In re COSCO Shipping Lines Co., Ltd. – Compliance with Order to Pay Reparations in FMC Docket No. 2022(I)",
+    "document_number": 3,
+    "description": "Received Response of COSCO Shipping Lines Co., Ltd. to the Commission’s Order to Show Cause (w/ Exhibits 1–2, confidential version)",
+    "served_date": "2026-12-01",
+    "unavailable": true
+  },
+  {
+    "proceeding_number": "26-13",
+    "proceeding_title": "In re COSCO Shipping Lines Co., Ltd. – Compliance with Order to Pay Reparations in FMC Docket No. 2022(I)",
+    "document_number": 4,
+    "description": "Received Appendix to Response of COSCO Shipping Lines Co., Ltd. to the Commission's Order to Show (confidential version)",
+    "served_date": "2026-12-01",
+    "unavailable": true
+  },
+  {
     "proceeding_number": "25-14",
     "proceeding_title": "Way2Go Cargo Corp. v. Oak Way Cargo, LLC",
     "document_number": 75,
